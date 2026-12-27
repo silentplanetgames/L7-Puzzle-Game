@@ -1,0 +1,11 @@
+{
+    "name": "L7.PlayModeTests",
+    "rootNamespace": "L7.Tests",
+    "references": [
+        "L7.Runtime"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "autoReferenced": false
+}
