@@ -1,0 +1,5 @@
+{
+  "name": "L7.Runtime",
+  "rootNamespace": "L7",
+  "references": ["Unity.InputSystem"]
+}
