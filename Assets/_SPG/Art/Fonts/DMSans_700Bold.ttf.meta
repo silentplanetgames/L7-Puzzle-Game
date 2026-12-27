@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7bdc92f9a349f00d9e46f1a1b84867c4
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - DM Sans
+  fontRenderingMode: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:
